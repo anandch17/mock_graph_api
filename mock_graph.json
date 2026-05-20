@@ -1,0 +1,543 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata",
+  "users": {
+    "value": [
+      {
+        "id": "u001",
+        "businessPhones": ["+91 9876543201"],
+        "displayName": "Anand Kumar",
+        "givenName": "Anand",
+        "jobTitle": "Software Engineer",
+        "mail": "anand.kumar@company.com",
+        "mobilePhone": "+91 9876543201",
+        "officeLocation": "Hyderabad",
+        "preferredLanguage": "en-US",
+        "surname": "Kumar",
+        "userPrincipalName": "anand.kumar@company.com",
+        "department": "Engineering"
+      },
+      {
+        "id": "u002",
+        "businessPhones": ["+91 9876543202"],
+        "displayName": "Rohit Sharma",
+        "givenName": "Rohit",
+        "jobTitle": "Product Manager",
+        "mail": "rohit.sharma@company.com",
+        "mobilePhone": "+91 9876543202",
+        "officeLocation": "Bangalore",
+        "preferredLanguage": "en-US",
+        "surname": "Sharma",
+        "userPrincipalName": "rohit.sharma@company.com",
+        "department": "Product"
+      },
+      {
+        "id": "u003",
+        "businessPhones": ["+91 9876543203"],
+        "displayName": "Poojitha Reddy",
+        "givenName": "Poojitha",
+        "jobTitle": "UX Designer",
+        "mail": "poojitha.reddy@company.com",
+        "mobilePhone": "+91 9876543203",
+        "officeLocation": "Hyderabad",
+        "preferredLanguage": "en-US",
+        "surname": "Reddy",
+        "userPrincipalName": "poojitha.reddy@company.com",
+        "department": "Design"
+      },
+      {
+        "id": "u004",
+        "businessPhones": ["+1 2125551004"],
+        "displayName": "Ketan Joshi",
+        "givenName": "Ketan",
+        "jobTitle": "DevOps Engineer",
+        "mail": "ketan.joshi@company.com",
+        "mobilePhone": "+1 2125551004",
+        "officeLocation": "New York",
+        "preferredLanguage": "en-US",
+        "surname": "Joshi",
+        "userPrincipalName": "ketan.joshi@company.com",
+        "department": "Infrastructure"
+      },
+      {
+        "id": "u005",
+        "businessPhones": ["+44 7700900005"],
+        "displayName": "Rithwika Sai",
+        "givenName": "Rithwika",
+        "jobTitle": "Data Scientist",
+        "mail": "rithwika.sai@company.com",
+        "mobilePhone": "+44 7700900005",
+        "officeLocation": "London",
+        "preferredLanguage": "en-GB",
+        "surname": "Sai",
+        "userPrincipalName": "rithwika.sai@company.com",
+        "department": "AI"
+      },
+      {
+        "id": "u006",
+        "businessPhones": ["+91 9876543206"],
+        "displayName": "Arjun Mehta",
+        "givenName": "Arjun",
+        "jobTitle": "Backend Engineer",
+        "mail": "arjun.mehta@company.com",
+        "mobilePhone": "+91 9876543206",
+        "officeLocation": "Pune",
+        "preferredLanguage": "en-US",
+        "surname": "Mehta",
+        "userPrincipalName": "arjun.mehta@company.com",
+        "department": "Engineering"
+      },
+      {
+        "id": "u007",
+        "businessPhones": ["+91 9876543207"],
+        "displayName": "Sneha Kapoor",
+        "givenName": "Sneha",
+        "jobTitle": "Frontend Engineer",
+        "mail": "sneha.kapoor@company.com",
+        "mobilePhone": "+91 9876543207",
+        "officeLocation": "Hyderabad",
+        "preferredLanguage": "en-US",
+        "surname": "Kapoor",
+        "userPrincipalName": "sneha.kapoor@company.com",
+        "department": "Engineering"
+      },
+      {
+        "id": "u008",
+        "businessPhones": ["+91 9876543208"],
+        "displayName": "Vikram Rao",
+        "givenName": "Vikram",
+        "jobTitle": "Cloud Architect",
+        "mail": "vikram.rao@company.com",
+        "mobilePhone": "+91 9876543208",
+        "officeLocation": "Chennai",
+        "preferredLanguage": "en-US",
+        "surname": "Rao",
+        "userPrincipalName": "vikram.rao@company.com",
+        "department": "Infrastructure"
+      },
+      {
+        "id": "u009",
+        "businessPhones": ["+91 9876543209"],
+        "displayName": "Meera Iyer",
+        "givenName": "Meera",
+        "jobTitle": "HR Manager",
+        "mail": "meera.iyer@company.com",
+        "mobilePhone": "+91 9876543209",
+        "officeLocation": "Mumbai",
+        "preferredLanguage": "en-US",
+        "surname": "Iyer",
+        "userPrincipalName": "meera.iyer@company.com",
+        "department": "HR"
+      },
+      {
+        "id": "u010",
+        "businessPhones": ["+91 9876543210"],
+        "displayName": "Rahul Verma",
+        "givenName": "Rahul",
+        "jobTitle": "QA Engineer",
+        "mail": "rahul.verma@company.com",
+        "mobilePhone": "+91 9876543210",
+        "officeLocation": "Bangalore",
+        "preferredLanguage": "en-US",
+        "surname": "Verma",
+        "userPrincipalName": "rahul.verma@company.com",
+        "department": "Quality"
+      }
+    ]
+  },
+  "mailboxSettings": {
+    "value": [
+      {
+        "userId": "u001",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "India Standard Time",
+        "language": {
+          "locale": "en-IN",
+          "displayName": "English (India)"
+        }
+      },
+      {
+        "userId": "u002",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "India Standard Time",
+        "language": {
+          "locale": "en-IN",
+          "displayName": "English (India)"
+        }
+      },
+      {
+        "userId": "u003",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "India Standard Time",
+        "language": {
+          "locale": "en-IN",
+          "displayName": "English (India)"
+        }
+      },
+      {
+        "userId": "u004",
+        "dateFormat": "MM/dd/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "Pacific Standard Time",
+        "language": {
+          "locale": "en-US",
+          "displayName": "English (United States)"
+        }
+      },
+      {
+        "userId": "u005",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "HH:mm",
+        "timeZone": "GMT Standard Time",
+        "language": {
+          "locale": "en-GB",
+          "displayName": "English (United Kingdom)"
+        }
+      },
+      {
+        "userId": "u006",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "India Standard Time",
+        "language": {
+          "locale": "en-IN",
+          "displayName": "English (India)"
+        }
+      },
+      {
+        "userId": "u007",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "India Standard Time",
+        "language": {
+          "locale": "en-IN",
+          "displayName": "English (India)"
+        }
+      },
+      {
+        "userId": "u008",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "India Standard Time",
+        "language": {
+          "locale": "en-IN",
+          "displayName": "English (India)"
+        }
+      },
+      {
+        "userId": "u009",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "India Standard Time",
+        "language": {
+          "locale": "en-IN",
+          "displayName": "English (India)"
+        }
+      },
+      {
+        "userId": "u010",
+        "dateFormat": "dd/MM/yyyy",
+        "timeFormat": "hh:mm tt",
+        "timeZone": "India Standard Time",
+        "language": {
+          "locale": "en-IN",
+          "displayName": "English (India)"
+        }
+      }
+    ]
+  },
+  "groups": {
+    "value": [
+      {
+        "id": "grp001",
+        "displayName": "Backend Team",
+        "mail": "backend-team@company.com",
+        "members": ["u001", "u006", "u010"]
+      },
+      {
+        "id": "grp002",
+        "displayName": "AI Team",
+        "mail": "ai-team@company.com",
+        "members": ["u005", "u003"]
+      },
+      {
+        "id": "grp003",
+        "displayName": "Infrastructure Team",
+        "mail": "infra-team@company.com",
+        "members": ["u004", "u008"]
+      },
+      {
+        "id": "grp004",
+        "displayName": "Frontend Team",
+        "mail": "frontend-team@company.com",
+        "members": ["u007", "u003"]
+      },
+      {
+        "id": "grp005",
+        "displayName": "Management Team",
+        "mail": "management-team@company.com",
+        "members": ["u002", "u009"]
+      }
+    ]
+  },
+  "places": {
+    "rooms": {
+      "value": [
+        {
+          "@odata.type": "#microsoft.graph.room",
+          "id": "room001",
+          "displayName": "Orion Room",
+          "emailAddress": "orion@company.com",
+          "capacity": 6,
+          "building": "Tower A",
+          "floorNumber": 3,
+          "floorLabel": "3F",
+          "label": "Conference Room",
+          "audioDeviceName": "Poly Studio",
+          "videoDeviceName": "Logitech Rally",
+          "displayDeviceName": "Samsung Display"
+        },
+        {
+          "@odata.type": "#microsoft.graph.room",
+          "id": "room002",
+          "displayName": "Galaxy Room",
+          "emailAddress": "galaxy@company.com",
+          "capacity": 12,
+          "building": "Tower B",
+          "floorNumber": 5,
+          "floorLabel": "5F",
+          "label": "Board Room",
+          "audioDeviceName": "Jabra Speak",
+          "videoDeviceName": "Logitech Meetup",
+          "displayDeviceName": "Sony Bravia"
+        },
+        {
+          "@odata.type": "#microsoft.graph.room",
+          "id": "room003",
+          "displayName": "Neptune Room",
+          "emailAddress": "neptune@company.com",
+          "capacity": 20,
+          "building": "Tower C",
+          "floorNumber": 2,
+          "floorLabel": "2F",
+          "label": "Townhall Room",
+          "audioDeviceName": "Bose Audio",
+          "videoDeviceName": "Cisco Webex",
+          "displayDeviceName": "LG UHD"
+        }
+      ]
+    }
+  },
+  "events": {
+    "value": [
+      {
+        "id": "evt001",
+        "subject": "Sprint Planning",
+        "start": {
+          "dateTime": "2026-05-21T10:00:00",
+          "timeZone": "India Standard Time"
+        },
+        "end": {
+          "dateTime": "2026-05-21T11:00:00",
+          "timeZone": "India Standard Time"
+        },
+        "organizer": {
+          "emailAddress": {
+            "name": "Anand Kumar",
+            "address": "anand.kumar@company.com"
+          }
+        },
+        "attendees": [
+          {
+            "type": "required",
+            "emailAddress": {
+              "name": "Rohit Sharma",
+              "address": "rohit.sharma@company.com"
+            }
+          }
+        ],
+        "location": {
+          "displayName": "Orion Room"
+        },
+        "isOnlineMeeting": true,
+        "onlineMeetingProvider": "teamsForBusiness"
+      },
+      {
+        "id": "evt002",
+        "subject": "Frontend Review",
+        "start": {
+          "dateTime": "2026-05-22T14:00:00",
+          "timeZone": "India Standard Time"
+        },
+        "end": {
+          "dateTime": "2026-05-22T15:00:00",
+          "timeZone": "India Standard Time"
+        },
+        "organizer": {
+          "emailAddress": {
+            "name": "Sneha Kapoor",
+            "address": "sneha.kapoor@company.com"
+          }
+        },
+        "attendees": [
+          {
+            "type": "required",
+            "emailAddress": {
+              "name": "Poojitha Reddy",
+              "address": "poojitha.reddy@company.com"
+            }
+          }
+        ],
+        "location": {
+          "displayName": "Galaxy Room"
+        }
+      },
+      {
+        "id": "evt003",
+        "subject": "AI Model Sync",
+        "start": {
+          "dateTime": "2026-05-23T16:00:00",
+          "timeZone": "GMT Standard Time"
+        },
+        "end": {
+          "dateTime": "2026-05-23T17:00:00",
+          "timeZone": "GMT Standard Time"
+        },
+        "organizer": {
+          "emailAddress": {
+            "name": "Rithwika Sai",
+            "address": "rithwika.sai@company.com"
+          }
+        },
+        "attendees": [
+          {
+            "type": "required",
+            "emailAddress": {
+              "name": "Poojitha Reddy",
+              "address": "poojitha.reddy@company.com"
+            }
+          }
+        ],
+        "location": {
+          "displayName": "Teams Meeting"
+        },
+        "isOnlineMeeting": true,
+        "onlineMeetingProvider": "teamsForBusiness"
+      },
+      {
+        "id": "evt004",
+        "subject": "Infrastructure Planning",
+        "start": {
+          "dateTime": "2026-05-24T09:00:00",
+          "timeZone": "Pacific Standard Time"
+        },
+        "end": {
+          "dateTime": "2026-05-24T10:00:00",
+          "timeZone": "Pacific Standard Time"
+        },
+        "organizer": {
+          "emailAddress": {
+            "name": "Ketan Joshi",
+            "address": "ketan.joshi@company.com"
+          }
+        },
+        "attendees": [
+          {
+            "type": "required",
+            "emailAddress": {
+              "name": "Vikram Rao",
+              "address": "vikram.rao@company.com"
+            }
+          }
+        ],
+        "location": {
+          "displayName": "Neptune Room"
+        }
+      },
+      {
+        "id": "evt005",
+        "subject": "HR Policy Discussion",
+        "start": {
+          "dateTime": "2026-05-25T11:00:00",
+          "timeZone": "India Standard Time"
+        },
+        "end": {
+          "dateTime": "2026-05-25T12:00:00",
+          "timeZone": "India Standard Time"
+        },
+        "organizer": {
+          "emailAddress": {
+            "name": "Meera Iyer",
+            "address": "meera.iyer@company.com"
+          }
+        },
+        "attendees": [
+          {
+            "type": "required",
+            "emailAddress": {
+              "name": "Rahul Verma",
+              "address": "rahul.verma@company.com"
+            }
+          }
+        ],
+        "location": {
+          "displayName": "Galaxy Room"
+        }
+      }
+    ]
+  },
+  "schedules": {
+    "value": [
+      {
+        "scheduleId": "anand.kumar@company.com",
+        "availabilityView": "000022220000000022220000",
+        "workingHours": {
+          "daysOfWeek": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+          "startTime": "09:00:00.0000000",
+          "endTime": "18:00:00.0000000",
+          "timeZone": {
+            "name": "India Standard Time"
+          }
+        }
+      },
+      {
+        "scheduleId": "rohit.sharma@company.com",
+        "availabilityView": "000000222200000000222000"
+      },
+      {
+        "scheduleId": "poojitha.reddy@company.com",
+        "availabilityView": "000022000022000022000000"
+      },
+      {
+        "scheduleId": "ketan.joshi@company.com",
+        "availabilityView": "000000000022220000000000"
+      },
+      {
+        "scheduleId": "rithwika.sai@company.com",
+        "availabilityView": "000022220000000022220000"
+      },
+      {
+        "scheduleId": "arjun.mehta@company.com",
+        "availabilityView": "000000222200000000222000"
+      },
+      {
+        "scheduleId": "sneha.kapoor@company.com",
+        "availabilityView": "000022000022000022000000"
+      },
+      {
+        "scheduleId": "vikram.rao@company.com",
+        "availabilityView": "000000000022220000000000"
+      },
+      {
+        "scheduleId": "meera.iyer@company.com",
+        "availabilityView": "000022220000000022220000"
+      },
+      {
+        "scheduleId": "rahul.verma@company.com",
+        "availabilityView": "000000222200000000222000"
+      }
+    ]
+  }
+}
