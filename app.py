@@ -26,6 +26,10 @@ def get_events():
 def get_mailbox_settings():
     return db["mailboxSettings"]
 
+@app.get("/v1.0/me/calendar/getSchedule")
+def get_schedule():
+    return db["schedules"]
+
 @app.post("/v1.0/me/calendar/getSchedule")
 def get_schedule():
     return db["schedules"]
